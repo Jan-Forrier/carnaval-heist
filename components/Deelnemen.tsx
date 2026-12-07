@@ -55,21 +55,8 @@ export default function Deelnemen() {
                   </div>
                 </a>
                 <div className="flex gap-4 items-center justify-center relative shrink-0">
-                  <a href="https://www.knokke-heist.be/sites/default/files/paragraph-file/Karrenreglement_4.pdf" target="_blank" rel="noopener noreferrer" className="font-body font-normal leading-normal text-[16px] text-black underline">
-                    Karrenreglement 2026
-                  </a>
-                  <div className="relative w-4 h-4 shrink-0 aspect-square text-[#000000]">
-                    <Download className="w-4 h-4" strokeWidth={2} aria-hidden="true" />
-                  </div>
-                </div>
-                <div className="flex gap-4 items-center justify-center relative shrink-0">
-                  <a
-                    href="/files/tijdelijke-politieverordening-veiligheid-carnavalsperiode-2026.pdf"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="font-body font-normal leading-normal text-[16px] text-black underline"
-                  >
-                    Tijdelijke Politieverordening
+                  <a href="/files/karrenreglement-2027.pdf" target="_blank" rel="noopener noreferrer" className="font-body font-normal leading-normal text-[16px] text-black underline">
+                    Karrenreglement 2027
                   </a>
                   <div className="relative w-4 h-4 shrink-0 aspect-square text-[#000000]">
                     <Download className="w-4 h-4" strokeWidth={2} aria-hidden="true" />
@@ -91,7 +78,7 @@ export default function Deelnemen() {
                 </div>
                 <div className="flex gap-4 items-center justify-center relative shrink-0">
                   <a 
-                    href="https://www.knokke-heist.be/sites/default/files/inline-files/Prins%28es%29%20carnaval%20-%20kandidaten%20draaiboek.pdf" 
+                    href="/files/draaiboek-kandidaten-prinses-carnaval.pdf" 
                     target="_blank" 
                     rel="noopener noreferrer" 
                     className="font-body font-normal leading-normal text-[16px] text-black underline"
