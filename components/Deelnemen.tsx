@@ -62,6 +62,19 @@ export default function Deelnemen() {
                     <Download className="w-4 h-4" strokeWidth={2} aria-hidden="true" />
                   </div>
                 </div>
+                <div className="flex gap-4 items-center justify-center relative shrink-0">
+                  <a
+                    href="/files/tijdelijke-politieverordening-veiligheid-carnavalsperiode-2027.pdf"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="font-body font-normal leading-normal text-[16px] text-black underline"
+                  >
+                    Tijdelijke Politieverordening
+                  </a>
+                  <div className="relative w-4 h-4 shrink-0 aspect-square text-[#000000]">
+                    <Download className="w-4 h-4" strokeWidth={2} aria-hidden="true" />
+                  </div>
+                </div>
               </div>
 
               {/* Item 2 */}
